@@ -1,0 +1,164 @@
+{
+  "app": {
+    "name": "PlanifPro",
+    "tagline": "Gestion de rendez-vous professionnelle"
+  },
+  "nav": {
+    "dashboard": "Tableau de bord",
+    "planning": "Planning",
+    "clients": "Clients",
+    "services": "Services",
+    "settings": "Paramètres",
+    "logout": "Déconnexion"
+  },
+  "welcome": {
+    "title": "Bienvenue sur",
+    "subtitle": "Organisez vos rendez-vous, gagnez du temps et offrez un meilleur service client."
+  },
+  "dashboard": {
+    "title": "Tableau de bord",
+    "todayDate": "Aujourd'hui",
+    "addAppointment": "Ajouter un rendez-vous",
+    "clientsList": "Liste des clients",
+    "fullPlanning": "Planning complet",
+    "stats": {
+      "todayAppointments": "RDV aujourd'hui",
+      "cancellations": "Annulations",
+      "nextAppointment": "Prochain RDV"
+    }
+  },
+  "planning": {
+    "title": "Planning",
+    "views": {
+      "day": "Jour",
+      "week": "Semaine",
+      "month": "Mois"
+    },
+    "actions": {
+      "add": "Ajouter",
+      "filter": "Filtrer",
+      "print": "Imprimer",
+      "sendReminder": "Envoyer rappel"
+    },
+    "filterByEmployee": "Filtrer par employé",
+    "allEmployees": "Tous les employés"
+  },
+  "appointment": {
+    "new": "Nouveau rendez-vous",
+    "edit": "Modifier le rendez-vous",
+    "client": "Client",
+    "selectClient": "Sélectionner un client",
+    "selectService": "Sélectionner un service",
+    "selectDate": "Sélectionner une date",
+    "selectTime": "Sélectionner une heure",
+    "selectProfessional": "Sélectionner un professionnel",
+    "phone": "Téléphone",
+    "service": "Service",
+    "date": "Date",
+    "time": "Heure",
+    "duration": "Durée",
+    "notes": "Notes",
+    "sendAutoReminder": "Envoyer rappel automatique",
+    "save": "Enregistrer",
+    "viewInPlanning": "Voir dans le planning",
+    "sendConfirmation": "Envoyer confirmation",
+    "confirm": "Confirmer le rendez-vous",
+    "available": "Disponible",
+    "unavailable": "Non disponible",
+    "status": {
+      "confirmed": "Confirmé",
+      "pending": "En attente",
+      "cancelled": "Annulé",
+      "completed": "Terminé"
+    }
+  },
+  "clients": {
+    "title": "Clients",
+    "search": "Rechercher un client...",
+    "addClient": "Ajouter un client",
+    "name": "Nom",
+    "phone": "Téléphone",
+    "email": "Email",
+    "history": "Historique",
+    "notes": "Notes internes",
+    "totalAppointments": "Total RDV"
+  },
+  "settings": {
+    "title": "Paramètres",
+    "reminders": {
+      "title": "Rappels",
+      "oneHour": "1 heure avant",
+      "twentyFourHours": "24 heures avant",
+      "enabled": "Activé",
+      "disabled": "Désactivé"
+    },
+    "language": {
+      "title": "Langue",
+      "french": "Français",
+      "arabic": "العربية"
+    },
+    "employees": {
+      "title": "Gestion des employés",
+      "add": "Ajouter un employé",
+      "name": "Nom",
+      "role": "Rôle",
+      "email": "Email"
+    },
+    "backup": {
+      "title": "Sauvegarde",
+      "local": "Locale",
+      "cloud": "Cloud"
+    },
+    "license": {
+      "title": "Licence / Paiement",
+      "status": "Statut",
+      "active": "Active",
+      "expired": "Expirée"
+    },
+    "theme": {
+      "title": "Thème",
+      "light": "Clair",
+      "dark": "Sombre"
+    }
+  },
+  "notifications": {
+    "title": "Notifications",
+    "remindersToSend": "Rappels à envoyer",
+    "modifiedAppointments": "RDV modifiés",
+    "cancelledAppointments": "RDV annulés",
+    "clientLate": "Client en retard",
+    "newWhatsAppMessage": "Nouveau message WhatsApp",
+    "markAsRead": "Marquer comme lu",
+    "clearAll": "Tout effacer"
+  },
+  "auth": {
+    "login": "Connexion",
+    "signup": "S'inscrire",
+    "signUp": "S'inscrire",
+    "email": "Email",
+    "password": "Mot de passe",
+    "forgotPassword": "Mot de passe oublié ?",
+    "signIn": "Se connecter",
+    "signOut": "Se déconnecter",
+    "noAccount": "Pas encore de compte ?",
+    "hasAccount": "Vous avez déjà un compte ?"
+  },
+  "common": {
+    "save": "Enregistrer",
+    "cancel": "Annuler",
+    "delete": "Supprimer",
+    "edit": "Modifier",
+    "close": "Fermer",
+    "confirm": "Confirmer",
+    "loading": "Chargement...",
+    "error": "Erreur",
+    "success": "Succès",
+    "noData": "Aucune donnée disponible",
+    "search": "Rechercher",
+    "filter": "Filtrer",
+    "export": "Exporter",
+    "import": "Importer",
+    "next": "Suivant",
+    "back": "Retour"
+  }
+}

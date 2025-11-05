@@ -1,0 +1,149 @@
+{
+  "app": {
+    "name": "بلانيف برو",
+    "tagline": "إدارة المواعيد الاحترافية"
+  },
+  "nav": {
+    "dashboard": "لوحة القيادة",
+    "planning": "التخطيط",
+    "clients": "العملاء",
+    "settings": "الإعدادات",
+    "logout": "تسجيل الخروج"
+  },
+  "dashboard": {
+    "title": "لوحة القيادة",
+    "todayDate": "اليوم",
+    "addAppointment": "إضافة موعد",
+    "clientsList": "قائمة العملاء",
+    "fullPlanning": "التخطيط الكامل",
+    "stats": {
+      "todayAppointments": "مواعيد اليوم",
+      "cancellations": "الإلغاءات",
+      "nextAppointment": "الموعد التالي"
+    }
+  },
+  "planning": {
+    "title": "التخطيط",
+    "views": {
+      "day": "يوم",
+      "week": "أسبوع",
+      "month": "شهر"
+    },
+    "actions": {
+      "add": "إضافة",
+      "filter": "تصفية",
+      "print": "طباعة",
+      "sendReminder": "إرسال تذكير"
+    },
+    "filterByEmployee": "تصفية حسب الموظف",
+    "allEmployees": "جميع الموظفين"
+  },
+  "appointment": {
+    "new": "موعد جديد",
+    "edit": "تعديل الموعد",
+    "client": "العميل",
+    "phone": "الهاتف",
+    "service": "الخدمة",
+    "date": "التاريخ",
+    "time": "الوقت",
+    "duration": "المدة",
+    "notes": "ملاحظات",
+    "sendAutoReminder": "إرسال تذكير تلقائي",
+    "save": "حفظ",
+    "viewInPlanning": "عرض في التخطيط",
+    "sendConfirmation": "إرسال تأكيد",
+    "status": {
+      "confirmed": "مؤكد",
+      "pending": "قيد الانتظار",
+      "cancelled": "ملغى",
+      "completed": "مكتمل"
+    }
+  },
+  "clients": {
+    "title": "العملاء",
+    "search": "البحث عن عميل...",
+    "addClient": "إضافة عميل",
+    "name": "الاسم",
+    "phone": "الهاتف",
+    "email": "البريد الإلكتروني",
+    "history": "السجل",
+    "notes": "ملاحظات داخلية",
+    "totalAppointments": "إجمالي المواعيد"
+  },
+  "settings": {
+    "title": "الإعدادات",
+    "reminders": {
+      "title": "التذكيرات",
+      "oneHour": "قبل ساعة واحدة",
+      "twentyFourHours": "قبل 24 ساعة",
+      "enabled": "مفعل",
+      "disabled": "معطل"
+    },
+    "language": {
+      "title": "اللغة",
+      "french": "Français",
+      "arabic": "العربية"
+    },
+    "employees": {
+      "title": "إدارة الموظفين",
+      "add": "إضافة موظف",
+      "name": "الاسم",
+      "role": "الدور",
+      "email": "البريد الإلكتروني"
+    },
+    "backup": {
+      "title": "النسخ الاحتياطي",
+      "local": "محلي",
+      "cloud": "سحابي"
+    },
+    "license": {
+      "title": "الترخيص / الدفع",
+      "status": "الحالة",
+      "active": "نشط",
+      "expired": "منتهي"
+    },
+    "theme": {
+      "title": "المظهر",
+      "light": "فاتح",
+      "dark": "داكن"
+    }
+  },
+  "notifications": {
+    "title": "الإشعارات",
+    "remindersToSend": "تذكيرات للإرسال",
+    "modifiedAppointments": "مواعيد معدلة",
+    "cancelledAppointments": "مواعيد ملغاة",
+    "clientLate": "عميل متأخر",
+    "newWhatsAppMessage": "رسالة واتساب جديدة",
+    "markAsRead": "وضع علامة كمقروء",
+    "clearAll": "مسح الكل"
+  },
+  "common": {
+    "save": "حفظ",
+    "cancel": "إلغاء",
+    "delete": "حذف",
+    "edit": "تعديل",
+    "close": "إغلاق",
+    "confirm": "تأكيد",
+    "loading": "جاري التحميل...",
+    "error": "خطأ",
+    "success": "نجاح",
+    "noData": "لا توجد بيانات متاحة",
+    "search": "بحث",
+    "filter": "تصفية",
+    "export": "تصدير",
+    "import": "استيراد"
+  },
+  "auth": {
+    "login": "تسجيل الدخول",
+    "signup": "إنشاء حساب",
+    "signUp": "إنشاء حساب",
+    "email": "البريد الإلكتروني",
+    "password": "كلمة المرور",
+    "forgotPassword": "نسيت كلمة المرور؟",
+    "signIn": "تسجيل الدخول",
+    "signOut": "تسجيل الخروج",
+    "noAccount": "ليس لديك حساب؟",
+    "hasAccount": "هل لديك حساب بالفعل؟"
+  }
+}
